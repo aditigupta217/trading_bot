@@ -1,0 +1,36 @@
+2026-05-20 22:34:26 | INFO | Trading bot started
+2026-05-20 22:34:26 | INFO | Trading bot started
+2026-05-20 22:34:26 | INFO | Trading bot started
+2026-05-20 22:34:26 | INFO | Trading bot started
+2026-05-20 22:34:26 | INFO | Input received | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.01 price=95000
+2026-05-20 22:34:26 | INFO | Input received | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.01 price=95000
+2026-05-20 22:34:26 | INFO | Input received | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.01 price=95000
+2026-05-20 22:34:26 | INFO | Input received | symbol=BTCUSDT side=SELL type=LIMIT quantity=0.01 price=95000
+2026-05-20 22:34:26 | INFO | Validating user inputs...
+2026-05-20 22:34:26 | INFO | Validating user inputs...
+2026-05-20 22:34:26 | INFO | Validating user inputs...
+2026-05-20 22:34:26 | INFO | Validating user inputs...
+2026-05-20 22:34:26 | INFO | Validation passed: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0}
+2026-05-20 22:34:26 | INFO | Validation passed: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0}
+2026-05-20 22:34:26 | INFO | Validation passed: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0}
+2026-05-20 22:34:26 | INFO | Validation passed: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0}
+2026-05-20 22:34:26 | INFO | Binance client initialized successfully
+2026-05-20 22:34:26 | INFO | Binance client initialized successfully
+2026-05-20 22:34:26 | INFO | Binance client initialized successfully
+2026-05-20 22:34:26 | INFO | Binance client initialized successfully
+2026-05-20 22:34:26 | INFO | Placing LIMIT SELL order | Symbol: BTCUSDT | Quantity: 0.01 | Price: 95000.0
+2026-05-20 22:34:26 | INFO | Placing LIMIT SELL order | Symbol: BTCUSDT | Quantity: 0.01 | Price: 95000.0
+2026-05-20 22:34:26 | INFO | Placing LIMIT SELL order | Symbol: BTCUSDT | Quantity: 0.01 | Price: 95000.0
+2026-05-20 22:34:26 | INFO | Placing LIMIT SELL order | Symbol: BTCUSDT | Quantity: 0.01 | Price: 95000.0
+2026-05-20 22:34:26 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1779296666877, 'signature': '1a86f4a2fa97abb436d7626703d9457d3ea0b2226f03135aece347d844ad6632'}
+2026-05-20 22:34:26 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1779296666877, 'signature': '1a86f4a2fa97abb436d7626703d9457d3ea0b2226f03135aece347d844ad6632'}
+2026-05-20 22:34:26 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1779296666877, 'signature': '1a86f4a2fa97abb436d7626703d9457d3ea0b2226f03135aece347d844ad6632'}
+2026-05-20 22:34:26 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0, 'timeInForce': 'GTC', 'timestamp': 1779296666877, 'signature': '1a86f4a2fa97abb436d7626703d9457d3ea0b2226f03135aece347d844ad6632'}
+2026-05-20 22:34:27 | INFO | Order response: {'orderId': 13168778205, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'LgwnHE8VYyL4xvKIl9iNY9', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779296667029}
+2026-05-20 22:34:27 | INFO | Order response: {'orderId': 13168778205, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'LgwnHE8VYyL4xvKIl9iNY9', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779296667029}
+2026-05-20 22:34:27 | INFO | Order response: {'orderId': 13168778205, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'LgwnHE8VYyL4xvKIl9iNY9', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779296667029}
+2026-05-20 22:34:27 | INFO | Order response: {'orderId': 13168778205, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'LgwnHE8VYyL4xvKIl9iNY9', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779296667029}
+2026-05-20 22:34:27 | INFO | Trading bot finished
+2026-05-20 22:34:27 | INFO | Trading bot finished
+2026-05-20 22:34:27 | INFO | Trading bot finished
+2026-05-20 22:34:27 | INFO | Trading bot finished

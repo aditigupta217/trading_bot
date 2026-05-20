@@ -1,0 +1,9 @@
+2026-05-20 22:36:43 | INFO | Trading bot started
+2026-05-20 22:36:43 | INFO | Input received | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-05-20 22:36:43 | INFO | Validating user inputs...
+2026-05-20 22:36:43 | INFO | Validation passed: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.01}
+2026-05-20 22:36:43 | INFO | Binance client initialized successfully
+2026-05-20 22:36:43 | INFO | Placing MARKET BUY order | Symbol: BTCUSDT | Quantity: 0.01
+2026-05-20 22:36:43 | INFO | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1779296803969, 'signature': 'e93fd676d5e4e00f6c812fc714b350cee2caf600a25877817ebbf5307772bf12'}
+2026-05-20 22:36:44 | INFO | Order response: {'orderId': 13168787806, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'eRq9qAgW87Rtw9Iy6hzqbi', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779296804154}
+2026-05-20 22:36:44 | INFO | Trading bot finished
